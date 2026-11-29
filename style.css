@@ -161,7 +161,7 @@ p { margin: 0; text-wrap: pretty; }
   box-shadow: 0 6px 16px rgba(10, 0, 4, .5);
   outline: 3px dashed rgba(15, 51, 16, .35); outline-offset: -9px;
 }
-.sticker b { display: block; font-size: calc(var(--w) * .075); line-height: 1; text-transform: uppercase; }
+.sticker b { display: block; font-weight: 900; font-size: calc(var(--w) * .075); line-height: 1; text-transform: uppercase; }
 .sticker span { display: block; margin-top: .3em; font-weight: 900; font-size: calc(var(--w) * .03); line-height: 1.15; text-transform: uppercase; padding: 0 14%; }
 .front-strip {
   position: absolute; z-index: 1; left: 0; right: 0; bottom: 0; height: 11%;

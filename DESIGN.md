@@ -287,7 +287,7 @@ Keyboard keys in the controls table: near-white stock (#f8eded), ultramarine 900
 A fixed top bar: translucent oxblood with a 6px backdrop blur and a rose hairline at 12% opacity, the small wordmark with its 3D tag linking to the top, and the small play button. No menu.
 
 ### Motion
-- **The box turn:** scroll progress through the stage drives one custom property on the box. The cover holds for the first 12% of travel, then turns over the next 80% on a cubic in-out curve, from rotateY 26 degrees to 180 degrees, with a fixed -5 degree tilt. The scroll cue fades out after 4% of travel.
+- **The box turn:** scroll progress through the stage drives one custom property on the box. The cover holds for the first 10% of travel, then turns over the next 66% on a cubic in-out curve, from rotateY 26 degrees to 180 degrees, with a -5 degree tilt. From 78% to 92% of travel a second property grows the finished back face toward the reader (desktop: scale +14%, lift 4%, tilt to 0; phones: scale +11% from the top edge while the pitch steps down 44px), so the back panel below reads as that face laid flat. The scroll cue fades out after 4% of travel.
 - **State transitions:** buttons 0.18s, frames 0.25s, frame image zoom 0.5s, all on the shared ease-out `cubic-bezier(.16, 1, .3, 1)`.
 - **Reduced motion:** the stage collapses to a normal-height section, the box is fixed at its 26 degree cover angle, the scroll cue is hidden, and button and frame transitions are removed. Nothing else on the page animates.
 
