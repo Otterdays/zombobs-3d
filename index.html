@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zombobs 3D: a browser zombie shooter</title>
+<meta name="description" content="Hold the line against endless undead waves in a rain-soaked industrial night. A first-person zombie shooter that runs in your browser, solo or in online co-op for up to 6. Free on itch.io.">
+<meta name="theme-color" content="#6a0020">
+<link rel="icon" href="img/icon-192.png" type="image/png">
+<link rel="canonical" href="https://otterdays.github.io/zombobs-3d/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Zombobs 3D">
+<meta property="og:description" content="Hold the line against endless undead waves. Browser FPS, solo or online co-op for up to 6. Free on itch.io.">
+<meta property="og:image" content="https://otterdays.github.io/zombobs-3d/img/og.jpg">
+<meta property="og:url" content="https://otterdays.github.io/zombobs-3d/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="fonts/lato-900-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/cover.webp" as="image" type="image/webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <path id="wm-w" fill-rule="evenodd" d="M0 0L58 0L58 22L24 78L58 78L58 100L0 100L0 78L34 22L0 22ZM80 0L110 0L124 14L124 86L110 100L80 100L66 86L66 14ZM90 22L100 22L105 27L105 73L100 78L90 78L85 73L85 27ZM132 100L132 0L154 0L171 34L188 0L210 0L210 100L190 100L190 48L176 76L166 76L152 48L152 100ZM218 0L262 0L276 12L276 40L270 49L276 58L276 88L262 100L218 100ZM238 21L255 21L255 39L238 39ZM238 61L255 61L255 79L238 79ZM298 0L328 0L342 14L342 86L328 100L298 100L284 86L284 14ZM308 22L318 22L323 27L323 73L318 78L308 78L303 73L303 27ZM350 0L394 0L408 12L408 40L402 49L408 58L408 88L394 100L350 100ZM370 21L387 21L387 39L370 39ZM370 61L387 61L387 79L370 79ZM424 0L474 0L474 22L440 22L440 38L464 38L474 48L474 88L464 100L416 100L416 78L450 78L450 62L426 62L416 52L416 10Z"/>
+    <clipPath id="wm-u"><polygon points="-30,-30 504,-30 504,14.6 -30,68"/></clipPath>
+    <clipPath id="wm-l"><polygon points="-30,68 504,14.6 504,140 -30,140"/></clipPath>
+    <clipPath id="wm-s"><polygon points="-30,68 504,14.6 504,17.01 -30,70.41"/></clipPath>
+    <symbol id="wordmark" viewBox="-4 -6 496 112">
+      <g clip-path="url(#wm-u)"><use href="#wm-w" style="fill:var(--wm-a)"/></g>
+      <g transform="translate(12.16 1.0)"><g clip-path="url(#wm-l)"><use href="#wm-w" style="fill:var(--wm-b)"/></g><g clip-path="url(#wm-s)"><use href="#wm-w" style="fill:var(--wm-cut)"/></g></g>
+    </symbol>
+  </defs>
+</svg>
+
+<a class="skip" href="#back">Skip to the game details</a>
+
+<header class="topbar">
+  <a class="topbar-mark" href="#top" aria-label="Zombobs 3D, back to top"><svg aria-hidden="true"><use href="#wordmark"/></svg><span>3D</span></a>
+  <a class="btn btn-sm" href="https://otterdays.itch.io/zombobs-3d">Play free on itch.io</a>
+</header>
+
+<main id="top">
+  <!-- The box: front cover, spine and back. Scrolling turns it. -->
+  <section class="stage" aria-labelledby="pitch-title">
+    <div class="stage-pin">
+      <div class="scene">
+        <div class="box" id="box">
+          <div class="face front">
+            <img class="front-art" src="img/cover.webp" width="900" height="760" alt="First-person view in Sluice 04: a Walker, flashing red from a hit, lunges with its arms raised while more zombies close in behind it.">
+            <div class="front-top">
+              <svg class="front-wm" role="img" aria-label="Zombobs"><use href="#wordmark"/></svg>
+              <span class="tag-3d">3D</span>
+            </div>
+            <p class="front-line">Containment protocol failed.</p>
+            <div class="sticker" aria-hidden="true"><b>Free</b><span>play in your browser</span></div>
+            <div class="front-strip">
+              <span>Online co-op for up to 6</span>
+              <span class="front-plat">Web · Windows · Linux</span>
+            </div>
+          </div>
+          <div class="face spine" aria-hidden="true">
+            <svg class="spine-wm"><use href="#wordmark"/></svg>
+            <span class="spine-3d">3D</span>
+            <span class="spine-pub">OtterDays</span>
+          </div>
+          <div class="face back" aria-hidden="true">
+            <p class="back-mini-head">The night watch is you.</p>
+            <div class="back-mini-shots">
+              <img src="img/sector7-sm.webp" alt="" width="800" height="450" loading="lazy">
+              <img src="img/line9-sm.webp" alt="" width="800" height="450" loading="lazy">
+              <img src="img/umbra05-sm.webp" alt="" width="800" height="450" loading="lazy">
+            </div>
+            <ul class="back-mini-list">
+              <li>7 arenas</li><li>8 hostile classes</li><li>16 guns</li><li>Co-op for 6</li>
+            </ul>
+            <div class="back-mini-foot"><span class="barcode"></span><span>Free on itch.io</span></div>
+          </div>
+          <div class="face edge-r" aria-hidden="true"></div>
+          <div class="face edge-t" aria-hidden="true"></div>
+        </div>
+        <div class="shadow" aria-hidden="true"></div>
+      </div>
+
+      <div class="pitch">
+        <h1 id="pitch-title">Hold the line against endless undead waves.</h1>
+        <p class="pitch-body">A first-person zombie shooter in a rain-soaked industrial night. It runs in your browser, on a desktop or a phone, solo or in online co-op for up to six.</p>
+        <div class="pitch-actions">
+          <a class="btn btn-lg" href="https://otterdays.itch.io/zombobs-3d">Play free on itch.io</a>
+          <p class="pitch-dl">No install. Windows and Linux downloads are coming to the same page.</p>
+        </div>
+        <p class="pitch-hint" aria-hidden="true">Scroll to turn the box over</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- The back of the box, laid flat. -->
+  <article class="back-panel" id="back" aria-labelledby="back-title">
+    <div class="back-spine" aria-hidden="true"><div class="spine-word"><svg><use href="#wordmark"/></svg></div></div>
+    <div class="back-body">
+      <header class="back-head">
+        <h2 id="back-title">The night watch is you.</h2>
+        <p class="lede">Containment protocol failed. The undead pour in from every edge of the map, each wave bigger than the last. Scavenge ammo, stack power-ups, and see how long you last.</p>
+      </header>
+
+      <ul class="claims" aria-label="What is in the box">
+        <li><b>7</b><span>hand-built arenas, each with its own sky, skyline and soundscape</span></li>
+        <li><b>8</b><span>hostile classes that hear gunshots, flank and search</span></li>
+        <li><b>16</b><span>guns, each with its own reload and layered sound</span></li>
+        <li><b>21</b><span>pickups: supplies, timed buffs and specials</span></li>
+        <li><b>6</b><span>players in one online co-op room, by room code</span></li>
+      </ul>
+
+      <section class="arenas" aria-labelledby="arenas-title">
+        <h3 id="arenas-title" class="bar">Seven arenas, each with its own story</h3>
+        <ol class="arena-list">
+          <li class="arena arena-wide">
+            <button class="frame" type="button" data-full="img/sluice04.webp" aria-label="Enlarge Sluice 04 screenshot"><img src="img/sluice04-sm.webp" srcset="img/sluice04-sm.webp 800w, img/sluice04.webp 1600w" sizes="(min-width: 980px) 640px, 92vw" width="800" height="450" alt="Sluice 04: a bloated Walker advances down the green-lit pump hall." loading="lazy"></button>
+            <h4>Sluice 04</h4><p>A flooding pump station that narrows as you go.</p>
+          </li>
+          <li class="arena">
+            <button class="frame" type="button" data-full="img/sector7.webp" aria-label="Enlarge Sector 7 Works screenshot"><img src="img/sector7-sm.webp" width="800" height="450" alt="Sector 7 Works: a Walker steps out from behind a concrete wall under the steel roof beams." loading="lazy"></button>
+            <h4>Sector 7 Works</h4><p>A zigzag industrial plant under the cooling towers.</p>
+          </li>
+          <li class="arena">
+            <button class="frame" type="button" data-full="img/ward12.webp" aria-label="Enlarge Quarantine Ward screenshot"><img src="img/ward12-sm.webp" width="800" height="450" alt="Quarantine Ward: a teal-lit sealed medical block under a cloudy moon." loading="lazy"></button>
+            <h4>Quarantine Ward</h4><p>A sealed-off medical block.</p>
+          </li>
+          <li class="arena">
+            <button class="frame" type="button" data-full="img/line9.webp" aria-label="Enlarge Transit Yard screenshot"><img src="img/line9-sm.webp" width="800" height="450" alt="Transit Yard: the copper-lit rail roundhouse with crates and hazard posts." loading="lazy"></button>
+            <h4>Transit Yard</h4><p>A rail roundhouse.</p>
+          </li>
+          <li class="arena">
+            <button class="frame" type="button" data-full="img/umbra05.webp" aria-label="Enlarge Umbra 05 screenshot"><img src="img/umbra05-sm.webp" width="800" height="450" alt="Umbra 05: a zombie advances between the lettered pillars of the observatory." loading="lazy"></button>
+            <h4>Umbra 05</h4><p>A crescent observatory under a total eclipse.</p>
+          </li>
+          <li class="arena">
+            <button class="frame" type="button" data-full="img/blossom.webp" aria-label="Enlarge Peach Hill screenshot"><img src="img/blossom-sm.webp" width="800" height="450" alt="Peach Hill: sunlit orchard terraces with blossom trees and red gatehouses." loading="lazy"></button>
+            <h4>Peach Hill</h4><p>A sunlit terraced orchard and the Court of Harmony.</p>
+          </li>
+          <li class="arena arena-row">
+            <button class="frame" type="button" data-full="img/pilot06.webp" aria-label="Enlarge Pilot 06 screenshot"><img src="img/pilot06-sm.webp" srcset="img/pilot06-sm.webp 800w, img/pilot06.webp 1600w" sizes="(min-width: 980px) 680px, 92vw" width="800" height="450" alt="Pilot 06: a Walker closes in across the gasworks floor." loading="lazy"></button>
+            <h4>Pilot 06 <small>Trials</small></h4><p>A salvage-gated gasworks of seven yards round a burning pit, with hatches, tonics, traps and round modifiers.</p>
+          </li>
+        </ol>
+      </section>
+
+      <div class="split">
+        <section class="hostiles" aria-labelledby="hostiles-title">
+          <h3 id="hostiles-title" class="bar">Hostiles that play differently</h3>
+          <dl class="roster">
+            <div><dt>Walker</dt><dd>Shambles in from every edge.</dd></div>
+            <div><dt>Rusher</dt><dd>Sprints.</dd></div>
+            <div><dt>Crawler</dt><dd>Bounds in low on all fours.</dd></div>
+            <div><dt>Exploder</dt><dd>Carries a fuse. Put it down before it reaches you.</dd></div>
+            <div><dt>Hell Hound</dt><dd>Hunts in packs, circles and leaps.</dd></div>
+            <div><dt>Tank</dt><dd>Arrives from wave 6 and hits like a truck.</dd></div>
+            <div><dt>The Flenser</dt><dd>Arrives from wave 8 with dual bone scythes and a shriek that alerts the horde.</dd></div>
+            <div><dt>The Headmaster</dt><dd>The boss. Shows up every fifth wave.</dd></div>
+          </dl>
+          <p class="note">They hear your gunshots and footsteps, track your last position, flank and search.</p>
+        </section>
+
+        <section class="arsenal" aria-labelledby="arsenal-title">
+          <h3 id="arsenal-title" class="bar">Sixteen guns</h3>
+          <ul class="guns">
+            <li>M1911</li><li>Glock 19</li><li>Shotgun</li><li>SMG</li><li>Rifle</li><li>Riot Carbine</li>
+            <li>Mourning Bell <i>revolver</i></li><li>Switchyard <i>lever-action</i></li><li>Pylon-9 <i>burst PDW</i></li><li>Anvil <i>heavy magnum</i></li>
+            <li>Stitch <i>machine pistol</i></li><li>Twofold <i>break-action</i></li><li>Floodgate <i>twin-barrel</i></li><li>Cinder <i>single-shot</i></li>
+            <li>Riptide <i>pump shotgun</i></li><li>Moth <i>compact SMG</i></li>
+          </ul>
+          <p class="note">Earn XP from kills and waves, level up, trigger Promotion Supply Drops and unlock the arsenal. Land a 360 no-scope for bonus score.</p>
+        </section>
+      </div>
+
+      <section class="coop" aria-labelledby="coop-title">
+        <button class="frame coop-shot" type="button" data-full="img/select.webp" aria-label="Enlarge the sector select screenshot"><img src="img/select-sm.webp" width="800" height="450" alt="The Select Sector screen: seven sectors listed with threat levels, a floor plan of Sector 7 Works, and the Deploy button." loading="lazy"></button>
+        <div>
+          <h3 id="coop-title" class="bar">Online co-op for up to six</h3>
+          <p>Create a room, share the five-letter code, vote on the arena and ready up. Zombies, waves and score are shared. Companions can fill empty slots.</p>
+        </div>
+      </section>
+
+      <section class="specs" aria-labelledby="specs-title">
+        <h3 id="specs-title" class="bar">Plays anywhere</h3>
+        <table class="spec-table">
+          <tbody>
+            <tr><th scope="row">Runs on</th><td>Any current browser with WebGL 2, on a desktop, laptop, phone or tablet</td></tr>
+            <tr><th scope="row">Graphics</th><td>Five tiers from Potato to Ultra, picked for your device, with a governor that keeps the frame rate up</td></tr>
+            <tr><th scope="row">Input</th><td>Mouse and keyboard with rebindable keys, Xbox controller, or touch controls you can move and resize, with a left-handed mode</td></tr>
+            <tr><th scope="row">Saves</th><td>Export a save file or copy a save code, then load it on another device</td></tr>
+            <tr><th scope="row">Difficulty</th><td>Recruit, Survivor, Nightmare</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="controls" aria-labelledby="controls-title">
+        <h3 id="controls-title" class="bar">Controls</h3>
+        <div class="table-scroll" tabindex="0" role="region" aria-labelledby="controls-title">
+          <table class="ctl-table">
+            <thead><tr><th scope="col">Action</th><th scope="col">Keyboard and mouse</th><th scope="col">Controller</th><th scope="col">Touch</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Move</th><td><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></td><td>Left stick</td><td>Left stick</td></tr>
+              <tr><th scope="row">Look and aim</th><td>Mouse</td><td>Right stick</td><td>Drag right side</td></tr>
+              <tr><th scope="row">Shoot</th><td>Left click</td><td>RT</td><td>FIRE</td></tr>
+              <tr><th scope="row">Aim down sights</th><td>Hold right click</td><td>LT</td><td></td></tr>
+              <tr><th scope="row">Sprint</th><td><kbd>Shift</kbd></td><td>L3</td><td>RUN</td></tr>
+              <tr><th scope="row">Jump</th><td><kbd>Space</kbd></td><td>A</td><td>JUMP</td></tr>
+              <tr><th scope="row">Reload</th><td><kbd>R</kbd></td><td>X</td><td>RELOAD</td></tr>
+              <tr><th scope="row">Use</th><td><kbd>E</kbd></td><td>B</td><td>USE</td></tr>
+              <tr><th scope="row">Flashlight</th><td><kbd>F</kbd></td><td>D-pad up</td><td>Light button</td></tr>
+              <tr><th scope="row">Switch weapon</th><td><kbd>1</kbd> to <kbd>0</kbd></td><td>LB, RB, Y</td><td>Weapon cycle</td></tr>
+              <tr><th scope="row">Camera</th><td><kbd>V</kbd></td><td>R3</td><td></td></tr>
+              <tr><th scope="row">Pause</th><td><kbd>Esc</kbd></td><td>Menu</td><td>Menu button</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <footer class="box-foot">
+        <div class="foot-cta">
+          <p class="foot-title">Free. No install. Bring friends.</p>
+          <a class="btn btn-lg" href="https://otterdays.itch.io/zombobs-3d">Play free on itch.io</a>
+        </div>
+        <div class="foot-fine">
+          <div class="barcode barcode-lg" aria-hidden="true"></div>
+          <p>Made by <a href="https://otterdays.itch.io/">OtterDays</a>. AI-assisted: code, graphics, sounds and text. An original world: its own names, hostiles, arenas and look.</p>
+          <p>Screenshots are real frames from the game, captured on a laptop GPU at the Ultra tier.</p>
+        </div>
+      </footer>
+    </div>
+  </article>
+</main>
+
+<dialog class="viewer" id="viewer" aria-label="Screenshot">
+  <form method="dialog"><button class="viewer-close" aria-label="Close">Close</button></form>
+</dialog>
+
+<script src="main.js" defer></script>
+</body>
+</html>

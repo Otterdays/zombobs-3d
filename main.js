@@ -1,0 +1,45 @@
+// Box turn: scroll progress through the stage rotates the box from front to back.
+(() => {
+  const box = document.getElementById("box");
+  const stage = document.querySelector(".stage");
+  const hint = document.querySelector(".pitch-hint");
+  const reduce = window.matchMedia("(prefers-reduced-motion: reduce)");
+  let ticking = false;
+
+  const ease = (t) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2);
+
+  function update() {
+    ticking = false;
+    if (!box || !stage || reduce.matches) return;
+    const r = stage.getBoundingClientRect();
+    const travel = r.height - window.innerHeight;
+    const raw = travel > 0 ? Math.min(1, Math.max(0, -r.top / travel)) : 0;
+    // Hold the cover for the first 12% of travel, then turn.
+    const p = ease(Math.min(1, Math.max(0, (raw - 0.12) / 0.8)));
+    box.style.setProperty("--p", p.toFixed(4));
+    if (hint) hint.style.opacity = raw > 0.04 ? "0" : "";
+  }
+  const onScroll = () => { if (!ticking) { ticking = true; requestAnimationFrame(update); } };
+  window.addEventListener("scroll", onScroll, { passive: true });
+  window.addEventListener("resize", onScroll);
+  reduce.addEventListener?.("change", () => { box?.style.removeProperty("--p"); update(); });
+  update();
+})();
+
+// Screenshot viewer.
+(() => {
+  const dlg = document.getElementById("viewer");
+  if (!dlg || typeof dlg.showModal !== "function") return;
+  const img = document.createElement("img");
+  dlg.append(img);
+  document.querySelectorAll(".frame[data-full]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const src = btn.querySelector("img");
+      img.src = btn.dataset.full;
+      img.alt = src ? src.alt : "";
+      dlg.showModal();
+    });
+  });
+  dlg.addEventListener("click", (e) => { if (e.target === dlg) dlg.close(); });
+  dlg.addEventListener("close", () => { img.removeAttribute("src"); });
+})();
