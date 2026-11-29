@@ -92,9 +92,10 @@ p { margin: 0; text-wrap: pretty; }
 }
 .box {
   --p: 0;
+  --q: 0;
   position: absolute; left: 50%; top: 50%; width: 0; height: 0;
   transform-style: preserve-3d;
-  transform: rotateX(-5deg) rotateY(calc(26deg + var(--p) * 154deg));
+  transform: translateY(calc(var(--q) * var(--lift, -4%))) scale(calc(1 + var(--q) * var(--grow, .14))) rotateX(calc(-5deg + var(--q) * 5deg)) rotateY(calc(26deg + var(--p) * 154deg));
   will-change: transform;
 }
 .face { position: absolute; backface-visibility: hidden; -webkit-backface-visibility: hidden; overflow: hidden; }
@@ -185,7 +186,8 @@ p { margin: 0; text-wrap: pretty; }
 .back-mini-shots img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border: 2px solid var(--ultra); }
 .back-mini-shots img:first-child { grid-column: 1 / -1; }
 .back-mini-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: .3em .8em; font-weight: 900; font-size: calc(var(--w) * .045); text-transform: uppercase; }
-.back-mini-list li::before { content: ""; display: inline-block; width: .55em; height: .55em; background: var(--green); border: 2px solid var(--green-ink); margin-right: .4em; vertical-align: .02em; }
+.back-mini-list li { display: flex; align-items: baseline; gap: .4em; line-height: 1.15; }
+.back-mini-list li::before { content: ""; display: inline-block; width: .55em; height: .55em; background: var(--green); border: 2px solid var(--green-ink); flex: none; }
 .back-mini-foot { margin-top: auto; display: flex; align-items: flex-end; justify-content: space-between; font-weight: 900; font-size: calc(var(--w) * .035); text-transform: uppercase; }
 
 /* barcode (decorative print mark) */
@@ -324,7 +326,7 @@ kbd {
 @media (max-width: 900px) {
   .stage { height: 180vh; }
   .stage-pin { grid-template-columns: 1fr; grid-template-rows: auto auto; align-content: start; gap: 18px; padding-top: 66px; }
-  .scene { --h: min(50svh, 118vw); height: calc(var(--h) * 1.04); }
+  .scene { --h: min(50svh, 118vw); height: calc(var(--h) * 1.04); --grow: .03; --lift: 2%; }
   .pitch { text-align: left; }
   .pitch h1 { font-size: clamp(1.75rem, 7vw, 2.6rem); }
   .pitch-body { margin-top: .6rem; font-size: 1rem; }

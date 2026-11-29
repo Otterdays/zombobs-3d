@@ -14,9 +14,12 @@
     const r = stage.getBoundingClientRect();
     const travel = r.height - window.innerHeight;
     const raw = travel > 0 ? Math.min(1, Math.max(0, -r.top / travel)) : 0;
-    // Hold the cover for the first 12% of travel, then turn.
-    const p = ease(Math.min(1, Math.max(0, (raw - 0.12) / 0.8)));
+    // Hold the cover for the first 10% of travel, then turn.
+    const p = ease(Math.min(1, Math.max(0, (raw - 0.1) / 0.66)));
     box.style.setProperty("--p", p.toFixed(4));
+    // Last stretch: the back face comes up toward the reader before the panel takes over.
+    const q = ease(Math.min(1, Math.max(0, (raw - 0.78) / 0.14)));
+    box.style.setProperty("--q", q.toFixed(4));
     if (hint) hint.style.opacity = raw > 0.04 ? "0" : "";
   }
   const onScroll = () => { if (!ticking) { ticking = true; requestAnimationFrame(update); } };
